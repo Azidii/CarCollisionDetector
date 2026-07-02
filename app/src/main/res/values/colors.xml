@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Theme Colors -->
+    <color name="colorPrimary">#1B2838</color>
+    <color name="colorPrimaryDark">#0F1923</color>
+    <color name="colorPrimaryVariant">#263545</color>
+    <color name="colorAccent">#4FC3F7</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#121A24</color>
+    <color name="colorSurface">#1E2A36</color>
+    <color name="colorSurfaceVariant">#243342</color>
+    <color name="colorOnBackground">#E0E6ED</color>
+    <color name="colorOnSurface">#E0E6ED</color>
+    <color name="colorOnSurfaceVariant">#8FA3B8</color>
+
+    <!-- Severity Colors -->
+    <color name="severity_mild">#FDD835</color>
+    <color name="severity_mild_bg">#2A2A1A</color>
+    <color name="severity_moderate">#FF9800</color>
+    <color name="severity_moderate_bg">#2A2010</color>
+    <color name="severity_severe">#F44336</color>
+    <color name="severity_severe_bg">#2A1515</color>
+
+    <!-- Status Colors -->
+    <color name="status_connected">#4CAF50</color>
+    <color name="status_disconnected">#F44336</color>
+
+    <!-- Utility Colors -->
+    <color name="divider">#1A8FA3B8</color>
+    <color name="card_stroke">#1AFFFFFF</color>
+    <color name="ripple_light">#1AFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
